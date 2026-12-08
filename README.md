@@ -62,7 +62,7 @@ const oyatillo = {
     </td>
     <td width="50%" valign="top">
       <h3>🌿 EcoBrew</h3>
-      <p>Eco-friendly brand: 3D showcase website, landing page and a Telegram bot.</p>
+      <p>3D showcase website, landing page and a Telegram bot.</p>
       <a href="https://github.com/Oyatillo-dev/ecobrew-3d-showcase"><img src="https://img.shields.io/badge/3D-Three.js-000000?style=flat-square&logo=threedotjs"/></a>
       <a href="https://github.com/Oyatillo-dev/ecobrew-green-future"><img src="https://img.shields.io/badge/Web-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/></a>
       <a href="https://github.com/Oyatillo-dev/ecobrew-telegram_bot"><img src="https://img.shields.io/badge/Bot-Python-3776AB?style=flat-square&logo=python&logoColor=white"/></a>
@@ -71,7 +71,7 @@ const oyatillo = {
   <tr>
     <td width="50%" valign="top">
       <h3>💰 MoneyMind AI</h3>
-      <p>AI-powered personal finance assistant built with TypeScript.</p>
+      <p>AI-powered finance project built with TypeScript.</p>
       <a href="https://github.com/Oyatillo-dev/MoneyMind-AI"><img src="https://img.shields.io/badge/Repo-MoneyMind--AI-2c5364?style=flat-square&logo=github"/></a>
     </td>
     <td width="50%" valign="top">
@@ -88,7 +88,7 @@ const oyatillo = {
     </td>
     <td width="50%" valign="top">
       <h3>💈 Lider Barber</h3>
-      <p>Booking app for a barbershop, built with Flutter.</p>
+      <p>Mobile app for a barbershop, built with Flutter.</p>
       <a href="https://github.com/Oyatillo-dev/Lider_Barber"><img src="https://img.shields.io/badge/Repo-Lider__Barber-2c5364?style=flat-square&logo=github"/></a>
     </td>
   </tr>
