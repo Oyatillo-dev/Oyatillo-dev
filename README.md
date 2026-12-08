@@ -99,8 +99,12 @@ const oyatillo = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Oyatillo-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oyatillo-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://raw.githubusercontent.com/Oyatillo-dev/Oyatillo-dev/main/profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Oyatillo-dev/Oyatillo-dev/main/profile-summary-card-output/tokyonight/3-stats.svg" height="180" />
+  <img src="https://raw.githubusercontent.com/Oyatillo-dev/Oyatillo-dev/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="180" />
 </p>
 
 <p align="center">
@@ -108,7 +112,7 @@ const oyatillo = {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Oyatillo-dev&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://raw.githubusercontent.com/Oyatillo-dev/Oyatillo-dev/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
 </p>
 
 ---
